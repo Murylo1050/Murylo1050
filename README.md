@@ -12,8 +12,8 @@
 <br/>
 
 <div style="display: flex">
+   <img loading="lazy" height="180em" src="https://github-stats-extended.vercel.app/api?username=Murylo1050&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
   <img loading="lazy" height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Murylo1050&layout=compact&langs_count=7&theme=tokyonight"/>
- <img loading="lazy" height="180em" src="https://github-stats-extended.vercel.app/api?username=Murylo1050&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
 </div>
 
 
