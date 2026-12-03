@@ -7,7 +7,7 @@
 ## 💻 Technologies I use
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,c,cpp,html,css,react,mysql,git,github,linux,nginx,nextjs,nuxtjs,laravel,vue,docker,arch,mongodb,tailwind&amp;theme=dark&amp;perline=15" alt="Python, JavaScript, TypeScript, C, C++, HTML, CSS, React, Electron, Vite, SQLite, MySQL, Git, GitHub e Linux" />
+  <img src="https://skillicons.dev/icons?i=py,js,ts,c,cpp,html,css,react,mysql,git,github,linux,nginx,nextjs,nuxtjs,laravel,vue,docker,arch,mongodb,tailwind&amp;theme=dark&amp;perline=7" alt="Python, JavaScript, TypeScript, C, C++, HTML, CSS, React, Electron, Vite, SQLite, MySQL, Git, GitHub e Linux" />
 </p>
 <br/>
 
